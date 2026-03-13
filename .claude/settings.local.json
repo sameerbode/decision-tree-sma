@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/sambo/Projects/ClaudeCode/moxie-flowchart -type f -name \"*.json\" | grep -E \"\\(^[^/]*\\\\.json$|config|package\\)\" | head -20)"
+    ]
+  }
+}
