@@ -727,7 +727,10 @@ async function fetchHistory() {
     historyCache = rowsToEntries(results[0]);
   } catch (e) {
     console.error("Failed to fetch history:", e);
+    const panel = document.getElementById("historyPanel");
+    if (panel) panel.innerHTML = `<div class="no-history" style="color:#f87171">DB error: ${e.message}</div>`;
     historyCache = [];
+    return;
   }
   renderHistory();
 }
